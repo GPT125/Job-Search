@@ -1,0 +1,47 @@
+{
+  "name": "Application",
+  "type": "object",
+  "properties": {
+    "job_id": {
+      "type": "string",
+      "description": "Reference to the job"
+    },
+    "job_title": {
+      "type": "string",
+      "description": "Job title for display"
+    },
+    "company_name": {
+      "type": "string",
+      "description": "Company name for display"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "applied",
+        "reviewing",
+        "interview",
+        "offered",
+        "rejected",
+        "withdrawn"
+      ],
+      "default": "applied"
+    },
+    "cover_letter": {
+      "type": "string",
+      "description": "Cover letter text"
+    },
+    "ai_match_score": {
+      "type": "number",
+      "description": "AI-calculated match score 0-100"
+    },
+    "notes": {
+      "type": "string",
+      "description": "Additional notes"
+    }
+  },
+  "required": [
+    "job_id",
+    "job_title",
+    "company_name"
+  ]
+}

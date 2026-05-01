@@ -1,0 +1,51 @@
+{
+  "name": "Company",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Company name"
+    },
+    "logo_url": {
+      "type": "string",
+      "description": "URL to company logo"
+    },
+    "industry": {
+      "type": "string",
+      "description": "Industry sector"
+    },
+    "description": {
+      "type": "string",
+      "description": "Company description"
+    },
+    "website": {
+      "type": "string",
+      "description": "Company website URL"
+    },
+    "size": {
+      "type": "string",
+      "enum": [
+        "1-10",
+        "11-50",
+        "51-200",
+        "201-500",
+        "501-1000",
+        "1001-5000",
+        "5000+"
+      ],
+      "description": "Company size"
+    },
+    "location": {
+      "type": "string",
+      "description": "Company headquarters"
+    },
+    "is_verified": {
+      "type": "boolean",
+      "default": false,
+      "description": "Whether the company is verified"
+    }
+  },
+  "required": [
+    "name"
+  ]
+}

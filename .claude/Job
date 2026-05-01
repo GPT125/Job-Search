@@ -1,0 +1,94 @@
+{
+  "name": "Job",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string",
+      "description": "Job title"
+    },
+    "company_name": {
+      "type": "string",
+      "description": "Company name"
+    },
+    "company_logo": {
+      "type": "string",
+      "description": "Company logo URL"
+    },
+    "location": {
+      "type": "string",
+      "description": "Job location"
+    },
+    "location_type": {
+      "type": "string",
+      "enum": [
+        "remote",
+        "hybrid",
+        "onsite"
+      ],
+      "default": "onsite",
+      "description": "Work arrangement"
+    },
+    "salary_min": {
+      "type": "number",
+      "description": "Minimum salary"
+    },
+    "salary_max": {
+      "type": "number",
+      "description": "Maximum salary"
+    },
+    "description": {
+      "type": "string",
+      "description": "Full job description"
+    },
+    "requirements": {
+      "type": "string",
+      "description": "Job requirements"
+    },
+    "skills": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Required skills"
+    },
+    "experience_level": {
+      "type": "string",
+      "enum": [
+        "entry",
+        "mid",
+        "senior",
+        "lead",
+        "executive"
+      ],
+      "description": "Experience level"
+    },
+    "job_type": {
+      "type": "string",
+      "enum": [
+        "full-time",
+        "part-time",
+        "contract",
+        "freelance",
+        "internship"
+      ],
+      "default": "full-time"
+    },
+    "category": {
+      "type": "string",
+      "description": "Job category"
+    },
+    "is_active": {
+      "type": "boolean",
+      "default": true
+    },
+    "employer_email": {
+      "type": "string",
+      "description": "Email of the employer who posted"
+    }
+  },
+  "required": [
+    "title",
+    "company_name",
+    "description"
+  ]
+}

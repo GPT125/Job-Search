@@ -1,0 +1,34 @@
+{
+  "name": "SavedJob",
+  "type": "object",
+  "properties": {
+    "job_id": {
+      "type": "string"
+    },
+    "job_title": {
+      "type": "string"
+    },
+    "company_name": {
+      "type": "string"
+    },
+    "job_data": {
+      "type": "string",
+      "description": "JSON stringified job object for external jobs"
+    },
+    "source": {
+      "type": "string",
+      "enum": [
+        "internal",
+        "external"
+      ],
+      "default": "internal"
+    },
+    "notes": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "job_title",
+    "company_name"
+  ]
+}

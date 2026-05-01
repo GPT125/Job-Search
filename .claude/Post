@@ -1,0 +1,53 @@
+{
+  "name": "Post",
+  "type": "object",
+  "properties": {
+    "content": {
+      "type": "string",
+      "description": "Post text content"
+    },
+    "image_url": {
+      "type": "string",
+      "description": "Optional image attached to post"
+    },
+    "author_name": {
+      "type": "string"
+    },
+    "author_headline": {
+      "type": "string"
+    },
+    "author_avatar": {
+      "type": "string"
+    },
+    "likes": {
+      "type": "number",
+      "default": 0
+    },
+    "liked_by": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Emails of users who liked"
+    },
+    "post_type": {
+      "type": "string",
+      "enum": [
+        "update",
+        "article",
+        "job_share",
+        "milestone"
+      ],
+      "default": "update"
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "required": [
+    "content"
+  ]
+}
